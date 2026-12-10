@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KW65LNEKTK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KW65LNEKTK');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>SPINWORK — Launch alerts</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./reservation.css?v=figma-bg">
+  <script type="module" src="./reservation.js?v=impact-9"></script>
+</head>
+<body class="reservation">
+  <header class="reserve-header">
+    <a href="./index.html" aria-label="LAALAASENG home">
+      <picture>
+        <source media="(max-width: 767px)" srcset="./assets/hero-logo-mobile.svg">
+        <img src="./assets/hero-logo-desktop.svg" alt="LAALAASENG" width="168" height="30">
+      </picture>
+    </a>
+  </header>
+  <main class="reserve-scene">
+    <picture class="standing-photo">
+      <source media="(max-width: 767px)" srcset="./assets/reserve-standing-mobile.png">
+      <img src="./assets/reserve-standing.png" alt="Spin Standing three-tier organizer">
+    </picture>
+    <h1>Thanks for signing up for SPINWORK launch alerts.</h1>
+    <p class="reserve-offer">Reserve for $5. Save up to $163 at launch.</p>
+    <p class="reserve-description">Lock in Super Early Bird pricing for your SPINWORK rotating parts organizer. Decide which model you want when we launch on Kickstarter.</p>
+    <button class="reserve-button" type="button">Reserve for $5 now</button>
+    <p class="reserve-status" role="status" hidden></p>
+    <table id="launch-prices" class="reserve-prices" aria-label="SPINWORK launch pricing">
+      <thead><tr><th scope="col">Choose at launch</th><th scope="col">Regular campaign price</th><th scope="col">Super Early Bird price</th><th scope="col">Your savings after the $5 fee</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Spin Desktop · Single-tier</th><td>$243</td><td>$199</td><td>$39</td></tr>
+        <tr><th scope="row">Spin Standing · Three-tier</th><td>$933</td><td>$765</td><td>$163</td></tr>
+      </tbody>
+    </table>
+    <img class="desktop-photo" src="./assets/reserve-desktop.png" alt="Spin Desktop single-tier organizer">
+    <p class="reserve-fee">The US$5 reservation fee is charged separately. Including the fee, you’ll pay US$204 for Spin Desktop or US$770 for Spin Standing, before shipping and any applicable taxes.</p>
+    <a class="reserve-skip" href="./index.html#top">Skip for now — keep my launch alert</a>
+  </main>
+</body>
+</html>
