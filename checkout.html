@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KW65LNEKTK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KW65LNEKTK');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f3f1eb">
+  <title>SPINWORK — Reserve Super Early Bird for US$5</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./checkout.css?v=1">
+  <script src="https://js.stripe.com/v3/"></script>
+  <script type="module" src="./checkout.js?v=1"></script>
+</head>
+<body class="checkout-body">
+  <header class="checkout-header">
+    <div class="checkout-header-inner">
+      <a class="checkout-logo" href="./index.html" aria-label="LAALAASENG home">
+        <picture>
+          <source media="(max-width: 767px)" srcset="./assets/hero-logo-mobile.svg">
+          <img src="./assets/hero-logo-desktop.svg" alt="LAALAASENG" width="168" height="30">
+        </picture>
+      </a>
+      <a class="checkout-back" href="./reservation.html">&larr; Back to offer</a>
+    </div>
+  </header>
+
+  <main class="checkout-main">
+    <div id="sandbox-banner" class="sandbox-banner" hidden>
+      <strong>Test Mode (Sandbox)</strong> — No real money will be charged. Use Stripe test card <code>4242 4242 4242 4242</code> or a PayPal Sandbox buyer account.
+    </div>
+
+    <section class="checkout-grid" id="checkout-view">
+      <div class="checkout-showcase">
+        <p class="checkout-eyebrow">Kickstarter Super Early Bird</p>
+        <h1 class="checkout-title">Reserve for US$5.<br><span>Save up to US$163.</span></h1>
+        <p class="checkout-lead">Choose your SPINWORK model at Super Early Bird pricing when we launch on Kickstarter.</p>
+        <p class="checkout-footnote">Maximum savings are based on the three-tier model’s regular campaign price, after the US$5 fee.</p>
+        <figure class="checkout-hero-card">
+          <img src="./assets/checkout-hero-table.jpg" alt="SPINWORK studio showcase and Super Early Bird pricing" width="1440" height="810">
+        </figure>
+        <p class="checkout-fee-note">The US$5 reservation fee is charged separately. Totals exclude shipping and any applicable taxes.</p>
+      </div>
+
+      <aside class="checkout-panel" aria-label="Reservation payment">
+        <div class="checkout-card">
+          <div class="checkout-card-head">
+            <h2 class="checkout-card-title">SPINWORK Super Early Bird Reservation</h2>
+            <div class="checkout-price-row">
+              <span class="checkout-price">US$5.00</span>
+              <span class="checkout-price-sub">due today</span>
+            </div>
+            <p class="checkout-card-desc">Reserve today to lock in Super Early Bird pricing. You can choose either model when the Kickstarter campaign goes live.</p>
+          </div>
+
+          <form id="payment-form" class="payment-form" novalidate>
+            <div class="field-group">
+              <label class="field-label" for="checkout-email">Email address for your private VIP launch link</label>
+              <input id="checkout-email" name="email" type="email" class="field-input" placeholder="you@example.com" autocomplete="email" required>
+            </div>
+
+            <div id="paypal-section" class="paypal-section" hidden>
+              <div id="paypal-button-container"></div>
+              <div class="payment-divider"><span>or pay with card / wallet</span></div>
+            </div>
+
+            <div id="payment-element-wrap" class="payment-element-wrap">
+              <div id="payment-element-loading" class="payment-loading">Loading secure payment form...</div>
+              <div id="payment-element"></div>
+            </div>
+
+            <button id="submit-button" class="pay-button" type="submit" disabled>
+              <span id="submit-label">Reserve for US$5</span>
+            </button>
+
+            <p id="payment-message" class="payment-message" role="alert" hidden></p>
+
+            <div class="security-strip">
+              <span>Encrypted &amp; secured by Stripe</span>
+              <span>&middot;</span>
+              <span>100% refundable deposit</span>
+            </div>
+          </form>
+
+          <div class="checkout-policies">
+            <div class="policy-item">
+              <h3>Claim your price within 48 hours</h3>
+              <p>When SPINWORK launches on Kickstarter, we’ll send a private purchase link to the email address you used to reserve. Use it within 48 hours of launch to choose your model at its Super Early Bird price. The launch date will be announced by email.</p>
+            </div>
+            <div class="policy-item">
+              <h3>Refunds</h3>
+              <p>If you decide not to buy, you can request a refund of the US$5 fee after the campaign ends. You can also request a refund if we’re unable to honor your Super Early Bird offer.</p>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="success-view" class="success-view" hidden>
+      <div class="success-card">
+        <p class="success-badge">VIP Spot Confirmed</p>
+        <h1>You’re on the SPINWORK Super Early Bird list.</h1>
+        <p class="success-desc">
+          Your <strong>US$5.00</strong> reservation deposit is confirmed for <strong id="success-email"></strong>.
+          We’ll email your private VIP link when we launch on Kickstarter so you can lock in your model within 48 hours at 50% off MSRP.
+        </p>
+        <div id="vip-community-box" class="vip-community-box">
+          <h2>Next step: Join our VIP community</h2>
+          <p>Get behind-the-scenes production updates, ask questions directly to the creator, and get notified the moment Kickstarter goes live.</p>
+          <a id="vip-community-btn" class="vip-community-btn" href="#" target="_blank" rel="noopener noreferrer" hidden>Join VIP Community &rarr;</a>
+          <p id="vip-community-soon" class="vip-community-soon">We’ve sent your confirmation email and will share the private VIP group invite link there shortly.</p>
+        </div>
+        <a class="success-home-link" href="./index.html">Return to SPINWORK home</a>
+      </div>
+    </section>
+
+    <section class="models-section" aria-labelledby="models-heading">
+      <div class="models-head">
+        <h2 id="models-heading">Explore all 4 SPINWORK models</h2>
+        <p>You don’t need to pick a model today. Your US$5 reservation unlocks Super Early Bird pricing (50% OFF MSRP) on any configuration at launch.</p>
+      </div>
+      <div class="models-grid">
+        <figure class="model-card"><img src="./assets/checkout-desktop-3.jpg" alt="Spin Desktop 3-Compartment Organizer" loading="lazy" width="1440" height="810"></figure>
+        <figure class="model-card"><img src="./assets/checkout-desktop-4.jpg" alt="Spin Desktop 4-Compartment Organizer" loading="lazy" width="1440" height="810"></figure>
+        <figure class="model-card"><img src="./assets/checkout-standing-3.jpg" alt="Spin Standing 3-Tier 3-Compartment Organizer" loading="lazy" width="1440" height="810"></figure>
+        <figure class="model-card"><img src="./assets/checkout-standing-4.jpg" alt="Spin Standing 3-Tier 4-Compartment Organizer" loading="lazy" width="1440" height="810"></figure>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
